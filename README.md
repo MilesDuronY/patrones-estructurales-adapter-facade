@@ -37,7 +37,7 @@ El patron `Facade` ofrece una interfaz mas simple para interactuar con un conjun
 ## Estructura del repositorio
 
 ```text
-patrones-estructurales-adapter-facade-alumnos/
+patrones-estructurales-adapter-facade/
 |-- ejemplos/
 |   |-- README.md
 |   |-- adapter_ejemplo.py
@@ -47,4 +47,3 @@ patrones-estructurales-adapter-facade-alumnos/
 |   `-- tienda_online_base.py
 `-- .gitignore
 ```
-
